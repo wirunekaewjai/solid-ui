@@ -102,7 +102,7 @@ export function CalendarHeading(
     <CalendarPrimitive.CalendarHeading
       {...props}
       class={cn(
-        "cn-calendar-caption-label flex-1 text-center text-sm font-medium",
+        "cn-calendar-caption flex-1 text-center text-sm font-medium",
         props.class
       )}
     />
